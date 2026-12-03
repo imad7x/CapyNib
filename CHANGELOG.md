@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Features
+
+- A pure black dark theme for OLED screens, in Settings.
+
 ### Fixes
 
 - A note in the trash is in the trash on every device and tagged `#trash` in the memos web app.
