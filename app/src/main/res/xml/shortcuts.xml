@@ -8,7 +8,7 @@
         <intent
             android:action="io.github.markovcd.capynib.action.NEW_NOTE"
             android:targetClass="io.github.markovcd.capynib.ui.MainActivity"
-            android:targetPackage="io.github.markovcd.capynib" />
+            android:targetPackage="io.github.markovcd.capynib.lab" />
     </shortcut>
     <shortcut
         android:icon="@drawable/ic_shortcut_checklist"
@@ -17,7 +17,7 @@
         <intent
             android:action="io.github.markovcd.capynib.action.NEW_CHECKLIST"
             android:targetClass="io.github.markovcd.capynib.ui.MainActivity"
-            android:targetPackage="io.github.markovcd.capynib" />
+            android:targetPackage="io.github.markovcd.capynib.lab" />
     </shortcut>
     <shortcut
         android:icon="@drawable/ic_shortcut_audio_note"
@@ -26,6 +26,6 @@
         <intent
             android:action="io.github.markovcd.capynib.action.NEW_AUDIO_NOTE"
             android:targetClass="io.github.markovcd.capynib.ui.MainActivity"
-            android:targetPackage="io.github.markovcd.capynib" />
+            android:targetPackage="io.github.markovcd.capynib.lab" />
     </shortcut>
 </shortcuts>

@@ -8,12 +8,13 @@ android {
     compileSdk = 37
 
     defaultConfig {
-        applicationId = "io.github.markovcd.capynib"
+        // Lab build: its own id, so it installs beside the F-Droid Capynib and signs with the lab key.
+        applicationId = "io.github.markovcd.capynib.lab"
         minSdk = 26
         targetSdk = 36
         // A release commit raises both; the tag v<versionName> marks it (docs/adr/0004).
         versionCode = 3
-        versionName = "0.2.0"
+        versionName = "0.2.0-lab1"
     }
 
     // release.sh signs with the release key it is given; F-Droid builds without one and copies the

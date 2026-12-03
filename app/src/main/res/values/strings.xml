@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Capynib</string>
+    <string name="app_name">Capynib Lab</string>
 
     <string name="board_search_hint">Search</string>
     <string name="board_pinned">Pinned</string>
